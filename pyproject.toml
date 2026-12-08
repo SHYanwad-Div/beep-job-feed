@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# lets `pytest` find the jobfeed package from the repo root (fixes "No module named 'jobfeed'")
+pythonpath = ["."]
+testpaths = ["tests"]
